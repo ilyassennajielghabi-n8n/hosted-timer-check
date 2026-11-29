@@ -1,0 +1,13 @@
+name: Hosted timestamp
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '32 20 29 11 *'
+permissions: {}
+jobs:
+  timestamp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    steps:
+      - name: Record hosted time
+        run: date -u '+%F %T UTC' | tee -a "$GITHUB_STEP_SUMMARY"
