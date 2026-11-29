@@ -2,7 +2,7 @@ name: Hosted timestamp
 on:
   workflow_dispatch:
   schedule:
-    - cron: '32 20 29 11 *'
+    - cron: '*/5 * * * *'
 permissions: {}
 jobs:
   timestamp:
